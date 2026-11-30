@@ -297,7 +297,7 @@ def broadcastvidfullbtn(update: Update, context: CallbackContext):
 def jb_hot_area(update: Update, context: CallbackContext):
     keyboard = InlineKeyboardMarkup([
         [InlineKeyboardButton("CIQ", url="https://www.jbescortsvc.com/jb-hot-area/ciq")],
-        [InlineKeyboardButton("Sentosa", url="https://www.jbescortsvc.com/jb-hot-area/sentosa")],
+        [InlineKeyboardButton("Mount Austin", url="https://www.jbescortsvc.com/jb-hot-area/mount-austin")],
         [InlineKeyboardButton("Sri Yaacob", url="https://www.jbescortsvc.com/jb-hot-area/sri-yaacob")],
     ])
     update.message.reply_text("Click Area：", reply_markup=keyboard)
@@ -355,7 +355,7 @@ def button(update: Update, context: CallbackContext):
 def area(update: Update, context: CallbackContext):
     keyboard = InlineKeyboardMarkup([
         [InlineKeyboardButton("CIQ", url="https://www.jbescortsvc.com/jb-hot-area/ciq")],
-        [InlineKeyboardButton("Sentosa", url="https://www.jbescortsvc.com/jb-hot-area/sentosa")],  
+        [InlineKeyboardButton("Mount Austin", url="https://www.jbescortsvc.com/jb-hot-area/mount-austin")],  
         [InlineKeyboardButton("Sri Yaacob", url="https://www.jbescortsvc.com/jb-hot-area/sri-yaacob")],  
         [InlineKeyboardButton("JB1 Bukit Indah", url="https://www.jbescortsvc.com/jb-1-area/bukit-indah-1")],  
         [InlineKeyboardButton("JB1 Desa Tebrau", url="https://www.jbescortsvc.com/jb-1-area/desa-tebrau-1")],  
